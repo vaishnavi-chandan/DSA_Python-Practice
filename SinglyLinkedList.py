@@ -37,7 +37,7 @@ class LinkedList:
         new_node = Node(data)
 
         if position < 0:
-            print("Invalid position!")
+            print("Invalid position")
             return
 
         if position == 0:
