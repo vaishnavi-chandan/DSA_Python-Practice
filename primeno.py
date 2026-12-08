@@ -6,7 +6,7 @@ for i in range(2, (num // 2) + 1):
 else:
     print(num, "is a prime number")
 
-#
+
 # cpp for loop
 # flag =0
 # for(i=2; i<=num; i++):
